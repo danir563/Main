@@ -4,7 +4,7 @@ task.wait(2)
 
 local gameId = game.PlaceId
 
-if gameId == 17625359962 then
+if gameId == 17625359962 or gameId == 117398147513099 then
     -- Rivals
     loadstring(game:HttpGet(
         "https://raw.githubusercontent.com/danir563/Main/refs/heads/main/rivals.lua"
